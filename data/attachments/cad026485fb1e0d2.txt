@@ -1,0 +1,6 @@
+POST http://216.10.245.166/Library/Addbook.php
+Status: 200
+Time: 220 ms
+Request body: {'name': 'API Testing with Python', 'isbn': 'qa1e151b08', 'aisle': '42', 'author': 'Asha Khan'}
+
+{"Msg":"successfully added","ID":"qa1e151b0842"}

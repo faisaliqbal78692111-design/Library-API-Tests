@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-39ab0c51
+Status: 200
+Time: 238 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qa135b2e96","aisle":"100"},{"book_name":"Book 1","isbn":"qab8f27395","aisle":"101"},{"book_name":"Book 2","isbn":"qaee49d0ca","aisle":"102"}]
