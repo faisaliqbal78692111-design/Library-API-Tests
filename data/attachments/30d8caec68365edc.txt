@@ -1,6 +1,0 @@
-GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-ff5a9657
-Status: 200
-Time: 244 ms
-Request body: None
-
-[{"book_name":"Book 0","isbn":"qaee696244","aisle":"100"},{"book_name":"Book 1","isbn":"qa08a3b450","aisle":"101"},{"book_name":"Book 2","isbn":"qa660d7ad2","aisle":"102"}]
