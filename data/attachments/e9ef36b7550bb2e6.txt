@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-51ee6767
+Status: 200
+Time: 365 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qaea6980c3","aisle":"100"},{"book_name":"Book 1","isbn":"qa9d834e25","aisle":"101"},{"book_name":"Book 2","isbn":"qa9e2bbf7e","aisle":"102"}]
