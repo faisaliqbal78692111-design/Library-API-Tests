@@ -1,6 +1,0 @@
-GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-7277f679
-Status: 200
-Time: 258 ms
-Request body: None
-
-[{"book_name":"Book 0","isbn":"qa268f3370","aisle":"100"},{"book_name":"Book 1","isbn":"qa1c39e6dc","aisle":"101"},{"book_name":"Book 2","isbn":"qa89f2f128","aisle":"102"}]
