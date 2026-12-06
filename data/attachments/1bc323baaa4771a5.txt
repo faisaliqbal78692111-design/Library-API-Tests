@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-482caf50
+Status: 200
+Time: 252 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qa0a63055f","aisle":"100"},{"book_name":"Book 1","isbn":"qa93d4b941","aisle":"101"},{"book_name":"Book 2","isbn":"qa6ee4189f","aisle":"102"}]
