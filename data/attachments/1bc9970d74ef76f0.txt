@@ -1,0 +1,6 @@
+POST http://216.10.245.166/Library/Addbook.php
+Status: 200
+Time: 441 ms
+Request body: {'name': 'Selenium automation using Java', 'isbn': 'qa30a81ae4', 'aisle': '1223', 'author': 'Rahul QA'}
+
+{"Msg":"successfully added","ID":"qa30a81ae41223"}

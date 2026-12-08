@@ -1,6 +1,0 @@
-POST http://216.10.245.166/Library/Addbook.php
-Status: 200
-Time: 250 ms
-Request body: {'name': 'Book 1', 'isbn': 'qa9017773b', 'aisle': '101', 'author': 'qa-author-b9c670df'}
-
-{"Msg":"successfully added","ID":"qa9017773b101"}

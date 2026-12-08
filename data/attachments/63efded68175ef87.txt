@@ -1,0 +1,6 @@
+POST http://216.10.245.166/Library/Addbook.php
+Status: 200
+Time: 434 ms
+Request body: {'name': 'Learn Appium Automation with Java', 'isbn': 'qac9e7d184', 'aisle': '227', 'author': 'John foe'}
+
+{"Msg":"Book Already Exists","ID":"qac9e7d184227"}
