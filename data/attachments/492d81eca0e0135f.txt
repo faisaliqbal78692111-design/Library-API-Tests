@@ -1,6 +1,0 @@
-GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-06c71cfc
-Status: 200
-Time: 435 ms
-Request body: None
-
-[{"book_name":"Book 0","isbn":"qada7efdd5","aisle":"100"},{"book_name":"Book 1","isbn":"qa0b49acd9","aisle":"101"},{"book_name":"Book 2","isbn":"qaed40f488","aisle":"102"}]
