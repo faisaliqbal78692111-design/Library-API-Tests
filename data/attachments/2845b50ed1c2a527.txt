@@ -1,6 +1,0 @@
-GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-d240c465
-Status: 200
-Time: 432 ms
-Request body: None
-
-[{"book_name":"Book 0","isbn":"qa7e904d63","aisle":"100"},{"book_name":"Book 1","isbn":"qa757cad47","aisle":"101"},{"book_name":"Book 2","isbn":"qa2ae6a6ca","aisle":"102"}]
