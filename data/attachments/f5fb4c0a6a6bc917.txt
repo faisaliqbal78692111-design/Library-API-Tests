@@ -1,0 +1,6 @@
+POST http://216.10.245.166/Library/Addbook.php
+Status: 200
+Time: 418 ms
+Request body: {'name': 'Book 2', 'isbn': 'qa0a357550', 'aisle': '102', 'author': 'qa-author-614acc97'}
+
+{"Msg":"successfully added","ID":"qa0a357550102"}

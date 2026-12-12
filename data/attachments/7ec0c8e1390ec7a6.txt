@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?ID=qa0c7fd127227
+Status: 200
+Time: 416 ms
+Request body: None
+
+[{"book_name":"Learn Appium Automation with Java","isbn":"qa0c7fd127","aisle":"227","author":"Lifecycle QA"}]
