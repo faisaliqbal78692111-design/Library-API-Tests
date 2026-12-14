@@ -1,6 +1,0 @@
-GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-697b30f5
-Status: 200
-Time: 452 ms
-Request body: None
-
-[{"book_name":"Book 0","isbn":"qa56e733aa","aisle":"100"},{"book_name":"Book 1","isbn":"qa61002953","aisle":"101"},{"book_name":"Book 2","isbn":"qaca1cc383","aisle":"102"}]
