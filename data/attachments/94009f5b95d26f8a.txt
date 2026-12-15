@@ -1,0 +1,6 @@
+POST http://216.10.245.166/Library/DeleteBook.php
+Status: 404
+Time: 424 ms
+Request body: {'ID': 'qa7fcd2990227'}
+
+{"msg":"Delete Book operation failed, looks like the book doesnt exists"}
