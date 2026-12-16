@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-b68c1fcc
+Status: 200
+Time: 455 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qa182232af","aisle":"100"},{"book_name":"Book 1","isbn":"qae8782832","aisle":"101"},{"book_name":"Book 2","isbn":"qa764c672b","aisle":"102"}]
