@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-ace9299b
+Status: 200
+Time: 437 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qa5b1cdcd4","aisle":"100"},{"book_name":"Book 1","isbn":"qa4ee84bb8","aisle":"101"},{"book_name":"Book 2","isbn":"qa16f9d759","aisle":"102"}]
