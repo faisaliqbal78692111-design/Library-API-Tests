@@ -1,6 +1,0 @@
-POST http://216.10.245.166/Library/DeleteBook.php
-Status: 200
-Time: 419 ms
-Request body: {'ID': 'qa66d88d2142'}
-
-{"msg":"book is successfully deleted"}

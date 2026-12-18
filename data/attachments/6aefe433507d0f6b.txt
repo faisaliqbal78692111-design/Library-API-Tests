@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-e34e3d0f
+Status: 200
+Time: 487 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qa36802748","aisle":"100"},{"book_name":"Book 1","isbn":"qae3fcb630","aisle":"101"},{"book_name":"Book 2","isbn":"qaf6f871f3","aisle":"102"}]
