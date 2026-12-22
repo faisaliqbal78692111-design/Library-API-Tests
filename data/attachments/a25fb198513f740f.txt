@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?ID=qae8a69095227
+Status: 200
+Time: 422 ms
+Request body: None
+
+[{"book_name":"Learn Appium Automation with Java","isbn":"qae8a69095","aisle":"227","author":"John foe"}]

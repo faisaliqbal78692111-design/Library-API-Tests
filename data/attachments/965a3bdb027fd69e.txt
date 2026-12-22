@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-2612dd78
+Status: 200
+Time: 436 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qae8d60ba3","aisle":"100"},{"book_name":"Book 1","isbn":"qad2c22a2d","aisle":"101"},{"book_name":"Book 2","isbn":"qa74293993","aisle":"102"}]
