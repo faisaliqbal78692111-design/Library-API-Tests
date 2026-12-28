@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-db2809c0
+Status: 200
+Time: 458 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qa1e5dd1d0","aisle":"100"},{"book_name":"Book 1","isbn":"qa5233b13f","aisle":"101"},{"book_name":"Book 2","isbn":"qa9f2cd14b","aisle":"102"}]
