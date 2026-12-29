@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-21302cfe
+Status: 200
+Time: 466 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qab8c7c4b4","aisle":"100"},{"book_name":"Book 1","isbn":"qaec7edf07","aisle":"101"},{"book_name":"Book 2","isbn":"qadc138ade","aisle":"102"}]
