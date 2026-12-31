@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-d5da5655
+Status: 200
+Time: 501 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qa043a3050","aisle":"100"},{"book_name":"Book 1","isbn":"qa5987efe1","aisle":"101"},{"book_name":"Book 2","isbn":"qa52d48d1f","aisle":"102"}]
