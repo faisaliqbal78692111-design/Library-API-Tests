@@ -1,0 +1,6 @@
+GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-fbf6d2f0
+Status: 200
+Time: 451 ms
+Request body: None
+
+[{"book_name":"Book 0","isbn":"qac383bf31","aisle":"100"},{"book_name":"Book 1","isbn":"qaee6f07bd","aisle":"101"},{"book_name":"Book 2","isbn":"qa9096e725","aisle":"102"}]

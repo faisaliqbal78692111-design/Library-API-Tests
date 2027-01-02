@@ -1,6 +1,0 @@
-GET http://216.10.245.166/Library/GetBook.php?AuthorName=qa-author-caa8a1b4
-Status: 200
-Time: 432 ms
-Request body: None
-
-[{"book_name":"Book 0","isbn":"qaf1243a2b","aisle":"100"},{"book_name":"Book 1","isbn":"qa30d4b474","aisle":"101"},{"book_name":"Book 2","isbn":"qacd5e2dcc","aisle":"102"}]
